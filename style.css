@@ -1,0 +1,268 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #6CA651;
+    background-size: cover;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 0px;
+    height: 80px;
+    background: #6B7445;
+    position: relative;
+}
+
+
+nav {
+    margin-left: auto;
+    /* Push nav to the right */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 60px;
+    margin-right: 50px;
+    font-size: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+nav a:hover {
+    color: rgb(212, 212, 212);
+    font-weight: bold;
+
+}
+
+.logo {
+    margin-right: 600px;
+}
+
+.logo img {
+    height: 80px;
+    width: auto;
+    margin-right: 50px;
+}
+
+main {
+    display: flex;
+    background-color: black;
+    flex: row;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    width: 300px;
+}
+
+.banner {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    background-color: #6CA651;
+}
+
+.banner img {
+    width: 80%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 128, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+
+}
+
+.banner img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 24px rgba(0, 128, 0, 0.4);
+}
+ 
+.products_title {
+    text-align: center;
+    padding-bottom: 50px;
+}
+/*
+.solar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 417px;
+    background-color: #A3D9D9;
+    margin-left: 50px;
+    margin-top: 100px;
+}
+
+.solar .caption {
+    text-align: center;
+    font-size: 24px;
+    color: #1A3567;
+    margin-top: 15px;
+}
+
+.solar.information {
+    color: #1A3567;
+    margin-top: 20px;
+    font-size: 24px;
+    margin-right: 20px;
+}
+
+.solar button {
+    width: 160px;
+    height: 51px;
+    border-radius: 27px;
+    background-color: #F6FF99;
+    border: none;
+    font-size: 24px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    margin-left: 185px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #cbdd00;
+    transition-duration: 0.4s;
+}
+
+.charger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 417px;
+    background-color: #A3D9D9;
+    margin-left: 600px;
+    margin-top: +
+    '''#00px;
+}
+
+.charger .caption{
+    text-align: center;
+    font-size: 24px;
+    color: #1A3567;
+    margin-top: 15px;
+}
+
+
+.charger.information{
+    color: #1A3567;
+    margin-top: 20px;
+    font-size: 24px;
+    margin-right: 20px;
+}
+
+.charger .button{
+    width: 160px;
+    height: 51px;
+    border-radius: 27px;
+    background-color: #F6FF99;
+    border: none;
+    font-size: 24px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    margin-left: 185px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #cbdd00;
+    transition-duration: 0.4s;
+} */
+
+
+
+products-title {
+    background: #dcdcdc;
+    display: inline-block;
+    padding: 15px 40px;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.products-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    background: #e5e5e5;
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+    border-radius: 6px;
+  
+}
+
+.product-card img {
+
+    width: 100%;
+    height: 250px;
+    border-radius: 4px;
+    object-fit: contain;
+    padding: 10px;
+}
+
+.product-card h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 20px 0 10px;
+}
+
+.product-card p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: black;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #444;
+}
+
+.carbon_title {
+    text-align: center;
+    padding-top: 50px;
+}
+
+.carbon-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.carbon-box{
+    background: #e5e5e5;
+    padding: 20px;
+    width: 500px;
+    text-align: center;
+    border-radius: 6px;
+}
